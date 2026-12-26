@@ -1,0 +1,20 @@
+{
+    "version": "5.1.0-win.3",
+    "description": "Portable virt-manager client for remote libvirt hosts on Windows",
+    "homepage": "https://github.com/ngtech/virt-manager-windows",
+    "license": "GPL-2.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ngtech/virt-manager-windows/releases/download/v5.1.0-win.3/virt-manager-5.1.0-win.3-x64.zip",
+            "hash": "03dc974619e0b38bf5b4d2f0fd3c3a13938ad6be8c40ac610bdd53cb9d72b13d"
+        }
+    },
+    "extract_dir": "virt-manager",
+    "bin": "virt-manager.cmd",
+    "shortcuts": [
+        [
+            "virt-manager.cmd",
+            "Virtual Machine Manager"
+        ]
+    ]
+}
