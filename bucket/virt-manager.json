@@ -13,8 +13,24 @@
     "bin": "virt-manager.cmd",
     "shortcuts": [
         [
-            "virt-manager.cmd",
-            "Virtual Machine Manager"
+            "bin\\pythonw.exe",
+            "Virtual Machine Manager",
+            "-I -B ..\\launch.py"
         ]
-    ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/ngtech/virt-manager-windows/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v?([\\d.]+-win\\.\\d+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ngtech/virt-manager-windows/releases/download/v$version/virt-manager-$version-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
 }
